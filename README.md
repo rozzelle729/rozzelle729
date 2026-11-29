@@ -25,7 +25,7 @@ New Era University
 
 - **Programming Languages:** Java, JavaScript, HTML, CSS, C#, PYTHON, SQL
 - **Database:** IBM DB2 Cloud
-- **Tools:** Eclipse, Jaspersoft Studio, Lucidchart, Visual Studio, JDoodle
+- **Tools:** Eclipse, Jaspersoft Studio, Lucidchart, Visual Studio, Intellij, JDoodle
 - **Web Development:** HTML, CSS, Javascript
 
 ---
