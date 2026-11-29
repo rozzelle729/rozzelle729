@@ -33,7 +33,7 @@ New Era University
 ## 📜 Certifications
 
 - [Oracle AI Database Foundations Associate ]([https://catalog-education.oracle.com/pls/certview/sharebadge?id=54215ADA4E7DC3E5091EFEABEAECF7824BFB4FBAA21444FC3C60CE1D58A971AC)]
-- [Oracle Cloud Infrastructure AI Foundations Associatee]([YOUR_CERTIFICATE_LINK](https://catalog-education.oracle.com/pls/certview/sharebadge?id=1B8B033D3FC281CB4C09DF398A450DF3E2DA550F0028A39E8677207B2CED37A0))
+- [Oracle Cloud Infrastructure AI Foundations Associatee]([https://catalog-education.oracle.com/pls/certview/sharebadge?id=1B8B033D3FC281CB4C09DF398A450DF3E2DA550F0028A39E8677207B2CED37A0]))
 - [Oracle Cloud Infrastructure Foundations Associate ]([YOUR_CERTIFICATE_LINK](https://catalog-education.oracle.com/pls/certview/sharebadge?id=1B8B033D3FC281CB4C09DF398A450DF3E2DA550F0028A39E8677207B2CED37A0))
 - [SQL and Relational Databases 101]([YOUR_CERTIFICATE_LINK](https://courses.cognitiveclass.ai/certificates/03cc515dcc6845e4ae3a39b11792158b))
 
