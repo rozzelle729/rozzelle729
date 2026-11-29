@@ -9,7 +9,7 @@ Welcome to my GitHub profile! I am passionate about programming, technology, and
 
 ## 👩‍💻 About Me
 
-I am **Rozzelle Anne M. Aglipay**, a Computer Science student with an interest in programming, database management, and software development. I enjoy tackling challenges, learning new technologies, and continuously improving my skills as I pursue my journey in the field of computing.
+I am a Computer Science student with an interest in programming, database management, and software development. I enjoy tackling challenges, learning new technologies, and continuously improving my skills as I pursue my journey in the field of computing.
 
 ---
 
